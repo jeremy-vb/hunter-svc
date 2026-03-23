@@ -1,0 +1,6 @@
+api\hunters\service\saver\HunterSaver.class
+api\hunters\repository\HunterRepository.class
+api\hunters\controller\HunterController.class
+api\hunters\dto\HunterRequestDto.class
+api\hunters\service\creator\HunterCreator.class
+api\hunters\entity\Hunter.class
